@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy
+matplotlib
+seaborn
+pyarrow
+ipykernel
+jupyter
+scikit-learn
+scipy
+xgboost
+joblib
+scikit-surprise
+streamlit
